@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="9" passed="0" failed="1" skipped="8">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-05T11:48:22 IST" name="Default suite" finished-at="2025-12-05T11:48:35 IST" duration-ms="13640">
+  <suite started-at="2025-12-05T13:04:51 IST" name="Default suite" finished-at="2025-12-05T13:05:10 IST" duration-ms="18678">
     <groups>
     </groups>
-    <test started-at="2025-12-05T11:48:22 IST" name="Default test" finished-at="2025-12-05T11:48:35 IST" duration-ms="13640">
+    <test started-at="2025-12-05T13:04:51 IST" name="Default test" finished-at="2025-12-05T13:05:10 IST" duration-ms="18678">
       <class name="myshop_test_pkg.Myshop_index_test">
-        <test-method is-config="true" signature="SetupBrowser()[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:22 IST" name="SetupBrowser" finished-at="2025-12-05T11:48:35 IST" duration-ms="13037" status="PASS">
+        <test-method is-config="true" signature="SetupBrowser()[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:04:52 IST" name="SetupBrowser" finished-at="2025-12-05T13:05:08 IST" duration-ms="16623" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- SetupBrowser -->
-        <test-method signature="verifyHomePageTitle()[pri:1, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyHomePageTitle" finished-at="2025-12-05T11:48:35 IST" duration-ms="24" status="FAIL">
+        <test-method signature="verifyHomePageTitle()[pri:1, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:08 IST" name="verifyHomePageTitle" finished-at="2025-12-05T13:05:08 IST" duration-ms="55" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "myshop_page.Myshop_indexpage.getPageTitle()" because "this.indexPage" is null]]>
@@ -51,7 +51,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyHomePageTitle -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="4" status="FAIL">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:08 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="189" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -103,7 +103,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method signature="verifyLogoDisplayed()[pri:2, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyLogoDisplayed" finished-at="2025-12-05T11:48:35 IST" duration-ms="1" status="SKIP">
+        <test-method signature="verifyLogoDisplayed()[pri:2, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyLogoDisplayed" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -148,11 +148,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLogoDisplayed -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method signature="verifySearchBar()[pri:3, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifySearchBar" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method signature="verifySearchBar()[pri:3, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifySearchBar" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -197,7 +197,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySearchBar -->
-        <test-method signature="verifyCartButtonClickable()[pri:4, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyCartButtonClickable" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResults -->
+        <test-method signature="verifyCartButtonClickable()[pri:4, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyCartButtonClickable" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -242,7 +246,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCartButtonClickable -->
-        <test-method signature="verifyContactUsLink()[pri:5, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyContactUsLink" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResults -->
+        <test-method signature="verifyContactUsLink()[pri:5, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyContactUsLink" finished-at="2025-12-05T13:05:09 IST" duration-ms="1" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -287,19 +295,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyContactUsLink -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testResults -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testResults -->
-        <test-method signature="verifyContactNumberDisplayed()[pri:6, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyContactNumberDisplayed" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method signature="verifyContactNumberDisplayed()[pri:6, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyContactNumberDisplayed" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -344,7 +344,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyContactNumberDisplayed -->
-        <test-method signature="verifyBestSellerNavigation()[pri:7, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyBestSellerNavigation" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResults -->
+        <test-method signature="verifyBestSellerNavigation()[pri:7, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyBestSellerNavigation" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -389,15 +393,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyBestSellerNavigation -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testResults -->
-        <test-method signature="verifyNewsletterSubscription()[pri:8, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyNewsletterSubscription" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method signature="verifyNewsletterSubscription()[pri:8, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyNewsletterSubscription" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -442,11 +442,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyNewsletterSubscription -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method signature="verifyShopNowButton()[pri:9, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="verifyShopNowButton" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method signature="verifyShopNowButton()[pri:9, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="verifyShopNowButton" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because "myshop_basepkg.myshop_baseclass.test" is null]]>
@@ -491,11 +491,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyShopNowButton -->
-        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="testResults" finished-at="2025-12-05T11:48:35 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="testResults(org.testng.ITestResult)[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="testResults" finished-at="2025-12-05T13:05:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testResults -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T11:48:35 IST" name="teardown" finished-at="2025-12-05T11:48:35 IST" duration-ms="477" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:myshop_test_pkg.Myshop_index_test@302552ec]" started-at="2025-12-05T13:05:09 IST" name="teardown" finished-at="2025-12-05T13:05:10 IST" duration-ms="1277" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->

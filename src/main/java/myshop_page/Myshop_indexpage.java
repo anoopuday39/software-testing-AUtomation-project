@@ -3,7 +3,6 @@ package myshop_page;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
@@ -13,44 +12,47 @@ public class Myshop_indexpage {
 	    private WebDriver driver;
 
 	    @FindBy(id = "search_query_top") 
-	    private WebElement searchBar;
+	     WebElement searchBar;
 
 	    @FindBy(name = "submit_search") 
-	    private WebElement searchBtn;
+	    WebElement searchBtn;
 
 	    @FindBy(xpath = "//b[normalize-space()='Cart']") 
-	    private WebElement cartIcon;
+	     WebElement cartIcon;
 
 	    @FindBy(xpath = "//a[@title='Contact us']") 
-	    private WebElement contactUs;
+	    WebElement contactUs;
 
 	    @FindBy(xpath = "//img[@alt='My Shop']") 
-	    private WebElement logo;
+	    WebElement logo;
 
 	    @FindBy(xpath = "//strong[normalize-space()='0123-456-789']") 
-	    private WebElement callNumber;
+	     WebElement callNumber;
 
 	    @FindBy(xpath = "//a[@class='bx-next']") 
-	    private WebElement slideRight;
+	   WebElement slideRight;
 
 	    @FindBy(xpath = "//a[@class='bx-prev']") 
-	    private WebElement slideLeft;
+	     WebElement slideLeft;
 
 	    @FindBy(xpath = "//button[contains(text(),'Shop now')]") 
-	    private WebElement shopNow;
+	     WebElement shopNow;
 
 	    @FindBy(xpath = "//a[@class='blockbestsellers']") 
-	    private WebElement bestSeller;
+	 WebElement bestSeller;
 
 	    @FindBy(id = "newsletter-input")
-	    private WebElement newsletterEmail;
+	   WebElement newsletterEmail;
 
 	    
 	    public Myshop_indexpage(WebDriver driver) {
-	        this.driver = driver;                 // FIXED
+	      
 	        PageFactory.initElements(driver, this);
 	    }
-
+public WebElement isSearchbarPresent() {
+	return searchBar;
+	
+}
 	    
 	    public String getPageTitle() {
 	        return driver.getTitle();
